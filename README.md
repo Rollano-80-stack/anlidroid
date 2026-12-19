@@ -72,10 +72,7 @@ The AnliDroid logo is an original design (a dome-headed robot with horns and a t
 ## About me
 
 Hi, I'm **Jeremiah Rollan**, a Filipino Android and Linux hobbyist. I made AnliDroid because I wanted a real Kali setup on my phone that looks good and is easy to use, without rooting. I keep improving it in my free time.
-
-- Facebook / Telegram: _your link_
-- TikTok: _your link_
-
+email: rollanjeremiah80@gmail.com
 ## Feedback
 
 Found a bug or have an idea? Message me with your device, Android version, Rootless/Chroot mode and what happened. If you like the project, share it with credits.
