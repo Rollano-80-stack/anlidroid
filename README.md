@@ -79,4 +79,4 @@ Found a bug or have an idea? Message me with your device, Android version, Rootl
 
 ---
 
-<div align="center">Made by <b>Jeremiah Rollan</b> · Not for illegal use · Stay legal, stay curious</div>
+<div align="center">Made by <b>❤️ at your glance</b> · Not for illegal use · Stay legal, stay curious</div>
