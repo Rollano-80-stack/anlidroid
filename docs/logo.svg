@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="AnliDroid logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1A33"/><stop offset="1" stop-color="#05080F"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B8CFF"/><stop offset="1" stop-color="#1747B8"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="10" y="10" width="492" height="492" rx="102" fill="none" stroke="#39FF72" stroke-opacity=".35" stroke-width="4"/>
+  <!-- dragon-horn antennae -->
+  <path d="M188 214 L142 104 L228 176 Z" fill="#22D3EE"/>
+  <path d="M324 214 L370 104 L284 176 Z" fill="#22D3EE"/>
+  <!-- android-style dome head -->
+  <path d="M120 312 A136 136 0 0 1 392 312 Z" fill="url(#head)"/>
+  <!-- sharp dragon eyes -->
+  <path d="M184 268 L240 246 L232 284 Z" fill="#39FF72"/>
+  <path d="M328 268 L272 246 L280 284 Z" fill="#39FF72"/>
+  <!-- terminal jaw -->
+  <rect x="120" y="332" width="272" height="116" rx="22" fill="#0A1224" stroke="#22D3EE" stroke-width="6"/>
+  <polyline points="170,368 214,390 170,412" fill="none" stroke="#39FF72" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="238" y1="414" x2="318" y2="414" stroke="#39FF72" stroke-width="16" stroke-linecap="round"/>
+</svg>
